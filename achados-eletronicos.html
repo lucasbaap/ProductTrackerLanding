@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achados em eletrônicos — consoles, controles e acessórios | Product Tracker Bot</title>
+<meta name="description" content="Seleção do Product Tracker Bot de consoles, controles, SSD e acessórios gamer na Amazon, com dicas de quando comprar e como monitorar o preço no Telegram.">
+<link rel="canonical" href="https://myproducttracker.com/achados-eletronicos.html">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Product Tracker Bot">
+<meta property="og:url" content="https://myproducttracker.com/achados-eletronicos.html">
+<meta property="og:title" content="Achados em eletrônicos — consoles, controles e acessórios | Product Tracker Bot">
+<meta property="og:description" content="Seleção do Product Tracker Bot de consoles, controles, SSD e acessórios gamer na Amazon, com dicas de quando comprar e como monitorar o preço no Telegram.">
+<meta property="og:image" content="https://myproducttracker.com/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Tracker Bot — monitore preços no Telegram">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://myproducttracker.com/achados-eletronicos.html">
+<meta name="twitter:title" content="Achados em eletrônicos — consoles, controles e acessórios | Product Tracker Bot">
+<meta name="twitter:description" content="Seleção do Product Tracker Bot de consoles, controles, SSD e acessórios gamer na Amazon, com dicas de quando comprar e como monitorar o preço no Telegram.">
+<meta name="twitter:image" content="https://myproducttracker.com/assets/og-card.jpg">
+
+<style>
+:root {
+  --bg: #0f1729; --card: #172033; --border: #1e2c42; --text: #e2e8f0;
+  --muted: #6b7d95; --accent: #3b82f6; --green: #22c55e; --red: #ef4444;
+  --green-bg: rgba(34, 197, 94, 0.08); --red-bg: rgba(239, 68, 68, 0.08);
+  --accent-bg: rgba(59, 130, 246, 0.12);
+  --bg-alt: #111a2e;
+  --radius: 14px; --radius-sm: 10px;
+  --max-width: 1100px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.01em;
+}
+::selection { background: rgba(59, 130, 246, 0.3); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Header ─────────────────────────────────────────────── */
+.site-header {
+  position: sticky; top: 0; z-index: 60;
+  background: rgba(15, 23, 41, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  max-width: var(--max-width); margin: 0 auto; padding: 0.7rem 1.5rem;
+}
+.logo {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-weight: 700; font-size: 1rem; color: var(--text); letter-spacing: -0.02em;
+}
+.logo:hover { text-decoration: none; color: var(--text); }
+.logo-icon {
+  width: 32px; height: 32px; border-radius: var(--radius-sm);
+  background: var(--accent-bg); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center; font-size: 1rem;
+}
+.logo-icon svg, .step-icon svg, .feature-icon svg {
+  display: block;
+  color: var(--accent);
+}
+.header-right {
+  display: flex; align-items: center; gap: 1.1rem;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 0.25rem;
+  list-style: none;
+}
+.nav-link {
+  color: var(--muted); font-size: 0.9rem; font-weight: 600;
+  padding: 0.4rem 0.75rem; border-radius: 8px;
+  transition: all 0.15s;
+}
+.nav-link:hover { color: var(--text); background: var(--accent-bg); text-decoration: none; }
+.nav-link.active { color: var(--accent); background: var(--accent-bg); }
+
+/* ── Mobile drawer menu ─────────────────────────────────── */
+.menu-toggle {
+  display: none;
+  align-items: center; justify-content: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  width: 40px; height: 40px;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+  flex-shrink: 0;
+}
+.menu-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.menu-toggle svg { display: block; }
+.menu-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 85;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.2s;
+}
+.mobile-drawer {
+  position: fixed; top: 0; left: 0;
+  height: 100%; width: min(78vw, 300px);
+  background: var(--card);
+  border-right: 1px solid var(--border);
+  z-index: 90;
+  transform: translateX(-100%);
+  transition: transform 0.2s;
+  display: flex; flex-direction: column;
+  padding: 1.25rem 0 1.5rem;
+}
+body.menu-open { overflow: hidden; }
+body.menu-open .menu-overlay { opacity: 1; pointer-events: auto; }
+body.menu-open .mobile-drawer { transform: translateX(0); }
+.drawer-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 1.25rem 1rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.75rem;
+}
+.drawer-brand {
+  font-weight: 700; font-size: 1rem; color: var(--text); letter-spacing: -0.02em;
+}
+.drawer-close {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: none; border: none;
+  color: var(--muted); cursor: pointer;
+  padding: 4px; border-radius: 6px;
+  transition: color 0.15s;
+}
+.drawer-close:hover { color: var(--text); }
+.drawer-close svg { display: block; }
+.mobile-drawer .drawer-links { list-style: none; }
+.mobile-drawer .drawer-links a {
+  display: block;
+  color: var(--text);
+  font-size: 1.05rem; font-weight: 600;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  transition: all 0.15s;
+}
+.mobile-drawer .drawer-links a:hover { background: var(--accent-bg); color: var(--accent); text-decoration: none; }
+.mobile-drawer .drawer-links a.active { color: var(--accent); background: var(--accent-bg); }
+.drawer-cta { margin-top: auto; padding: 1.25rem; }
+.drawer-cta .btn { width: 100%; }
+
+/* ── Buttons / CTA ──────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  background: var(--accent); color: #fff;
+  padding: 1rem 2.5rem; border-radius: 50px; font-size: 1.05rem; font-weight: 700;
+  border: none; cursor: pointer; transition: all 0.15s;
+  box-shadow: 0 6px 24px rgba(59, 130, 246, 0.35);
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.btn:hover {
+  background: #4f8df8; color: #fff; text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(59, 130, 246, 0.4);
+}
+.btn:active { transform: scale(0.97); opacity: 0.85; }
+.btn-lg { padding: 1.1rem 3rem; font-size: 1.15rem; }
+.btn-sm { padding: 0.55rem 1.15rem; font-size: 0.85rem; box-shadow: none; }
+
+/* ── Sections ───────────────────────────────────────────── */
+section { padding: 5rem 1.5rem; }
+.container { max-width: var(--max-width); margin: 0 auto; }
+.section-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800; letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+.section-sub {
+  text-align: center; color: var(--muted);
+  max-width: 640px; margin: 0 auto 3rem; font-size: 1.05rem;
+}
+
+
+.disclosure { background: var(--accent-bg); border: 1px solid rgba(59,130,246,.35); border-radius: var(--radius-sm); padding: .8rem 1rem; font-size: .9rem; text-align: center; max-width: 760px; margin: 0 auto 1.5rem; }
+.intro { max-width: 760px; margin: 0 auto 2.5rem; color: var(--muted); font-size: 1.02rem; }
+.intro p + p { margin-top: .8rem; }
+.updated { text-align: center; color: var(--muted); font-size: .8rem; margin-top: 1.5rem; }
+.items-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem; }
+.item-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: all .15s; }
+.item-card:hover { transform: translateY(-3px); border-color: rgba(59,130,246,.4); }
+.item-art { height: 150px; display: flex; align-items: center; justify-content: center; font-size: 3.6rem; background: linear-gradient(135deg, var(--g1), var(--g2)); }
+.item-art span { filter: drop-shadow(0 4px 10px rgba(0,0,0,.35)); }
+.item-media { height: 200px; display: flex; align-items: center; justify-content: center; background: #fff; padding: 16px; }
+.item-media img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.item-body { padding: 1.25rem 1.25rem 1.4rem; display: flex; flex-direction: column; flex-grow: 1; }
+.item-cat { font-size: .72rem; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; margin-bottom: .35rem; }
+.item-card h2 { font-size: 1.08rem; font-weight: 700; line-height: 1.35; margin-bottom: .6rem; letter-spacing: -.01em; }
+.item-card p.item-txt { font-size: .92rem; color: var(--muted); line-height: 1.65; flex-grow: 1; margin-bottom: 1.1rem; }
+.item-actions { display: flex; flex-direction: column; gap: .55rem; }
+.item-actions .btn { padding: .7rem 1.2rem; font-size: .92rem; box-shadow: none; }
+.btn-amazon { background: #f59e0b; color: #1a1a1a; }
+.btn-amazon:hover { background: #fbb024; color: #1a1a1a; }
+.btn-ghost { background: transparent; color: var(--accent); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--accent-bg); color: var(--accent); }
+.btn-light { background: #fff; color: #1d4ed8; box-shadow: none; }
+.btn-light:hover { background: #eef2ff; color: #1d4ed8; }
+@media (max-width: 640px) { .items-grid { grid-template-columns: 1fr; } }
+/* ── CTA final ──────────────────────────────────────────── */
+.cta-section {
+  position: relative; text-align: center;
+  padding: 4rem 1.5rem; overflow: hidden;
+  background: linear-gradient(135deg, var(--accent) 0%, #1d4ed8 100%);
+  color: #fff;
+}
+.cta-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 50% 60% at 80% 20%, rgba(255, 255, 255, 0.15) 0%, transparent 60%);
+}
+.cta-section h2 {
+  position: relative;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  margin-bottom: 0.75rem; letter-spacing: -0.02em;
+}
+.cta-section p {
+  position: relative; font-size: 1.05rem; opacity: 0.92;
+  margin-bottom: 1.75rem; max-width: 520px;
+  margin-left: auto; margin-right: auto;
+}
+.cta-section .btn { position: relative; }
+
+/* ── Footer ─────────────────────────────────────────────── */
+footer {
+  text-align: center; padding: 2rem 1.5rem;
+  font-size: 0.85rem; color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+footer a { color: var(--muted); text-decoration: underline; }
+footer a:hover { color: var(--accent); }
+
+/* ── Footer guides ──────────────────────────────────────── */
+.footer-guides {
+  display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem;
+  justify-content: center; align-items: center;
+  margin-top: 0.85rem;
+  font-size: 0.8rem;
+}
+.footer-guides-label {
+  text-transform: uppercase; letter-spacing: 0.08em;
+  font-size: 0.68rem; font-weight: 700; color: var(--muted);
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 640px) {
+  section { padding: 3rem 1rem; }
+  .header-inner { padding: 0.6rem 1rem; }
+  .header-right { gap: 0.6rem; }
+  .nav-links { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .post-card { flex: 1 1 100%; max-width: 100%; }
+  .btn-lg { padding: 1rem 2.2rem; font-size: 1.05rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="Product Tracker Bot">
+      <span class="logo-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/><polyline points="9 15 12 12 14 14 17 10"/></svg></span>
+      <span>Product Tracker</span>
+    </a>
+    <div class="header-right">
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="como-usar.html">Como usar</a></li>
+          <li><a class="nav-link" href="blog/index.html">Artigos</a></li>
+          <li><a class="nav-link active" href="achados-eletronicos.html" aria-current="page">Achados em eletrônicos</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a href="https://t.me/MyProductTrackerBot?start=achados" class="btn btn-sm" target="_blank" rel="noopener">Usar no Telegram</a>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" aria-hidden="true"></div>
+<nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile" aria-hidden="true">
+  <div class="drawer-header">
+    <span class="drawer-brand">Product Tracker</span>
+    <button class="drawer-close" type="button" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <ul class="drawer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="como-usar.html">Como usar</a></li>
+    <li><a href="blog/index.html">Artigos</a></li>
+    <li><a class="active" href="achados-eletronicos.html" aria-current="page">Achados em eletrônicos</a></li>
+  </ul>
+  <div class="drawer-cta">
+    <a href="https://t.me/MyProductTrackerBot?start=achados" class="btn" target="_blank" rel="noopener">Usar no Telegram</a>
+  </div>
+</nav>
+
+<main>
+
+<section aria-label="Achados em eletrônicos">
+  <div class="container">
+    <h1 class="section-title">Achados em eletrônicos</h1>
+    <p class="section-sub">Consoles, controles e acessórios gamer que vale ficar de olho antes de comprar.</p>
+    <div class="intro">
+      <p>Somos o Product Tracker, um bot de Telegram que monitora o preço de produtos em várias lojas e avisa quando o valor cai ou chega ao preço que você definiu. Aqui reunimos uma seleção curta de eletrônicos e games que nossos usuários mais acompanham.</p>
+      <p>Escolhemos esses itens porque o preço varia bastante ao longo do ano. Em cada um, deixamos uma dica sobre para quem serve e de quando costuma valer a pena esperar.</p>
+    </div>
+    <div class="items-grid">
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/ps5-slim.jpg" alt="PlayStation 5 Slim (Edição Digital)" width="569" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Console</p>
+        <h2>PlayStation 5 Slim (Edição Digital)</h2>
+        <p class="item-txt">Para quem quer entrar na geração atual sem ocupar espaço: é a versão mais compacta do PS5, sem leitor de disco, ideal se você compra jogos na loja digital. O forte é o SSD rápido e a biblioteca de exclusivos. Dica: consoles costumam ter promoção na Black Friday e no início do ano; monitore antes de comprar.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0CQKJN2C6?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_ps5_slim" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/switch-2.jpg" alt="Nintendo Switch 2 (modelo nacional)" width="581" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Console</p>
+        <h2>Nintendo Switch 2 (modelo nacional)</h2>
+        <p class="item-txt">Híbrido que serve tanto para jogar na TV quanto no modo portátil, ótimo para a família e para quem gosta dos exclusivos da Nintendo. O ponto forte é a tela maior e a bateria para sessões longas. Dica: defina um preço-alvo e deixe o bot avisar quando ele cair.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F6D7MQQB?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_switch_2" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/dualsense.jpg" alt="Controle sem fio DualSense (PS5) – Branco" width="600" height="423" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Controle</p>
+        <h2>Controle sem fio DualSense (PS5) – Branco</h2>
+        <p class="item-txt">Para quem quer um segundo controle para jogar acompanhado ou trocar o controle desgastado. Destaque para o gatilho adaptativo e a resposta tátil, que mudam a sensação de jogar. Dica: cores especiais e edições limitadas oscilam bastante de preço, vale acompanhar.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0FY6X2XXY?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_dualsense" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/pro-controller.jpg" alt="Nintendo Switch 2 Pro Controller" width="531" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Controle</p>
+        <h2>Nintendo Switch 2 Pro Controller</h2>
+        <p class="item-txt">Para quem joga o Switch 2 na TV por horas e prefere um controle de formato tradicional ao Joy-Con. O ponto forte é a bateria longa e o conforto. Dica: costuma entrar em ofertas em datas promocionais de games; monitore antes de fechar a compra.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0F3VTFD6J?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_switch_pro_controller" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/ssd-p310.jpg" alt="SSD NVMe M.2 para ampliar o armazenamento do PS5" width="600" height="171" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Armazenamento</p>
+        <h2>SSD NVMe M.2 para ampliar o armazenamento do PS5</h2>
+        <p class="item-txt">Para quem ficou sem espaço no PS5 e quer instalar mais jogos com velocidade de SSD. É um modelo PCIe Gen4 de alta leitura sequencial; o console exige dissipador de calor no SSD, então confira a compatibilidade na página da Amazon antes de comprar. Dica: o preço de SSD oscila com frequência, ótimo item para monitorar.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0DC8VPSHV?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_ssd_nvme_ps5" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/pulse-elite.jpg" alt="Headset sem fio PULSE Elite (PS5)" width="447" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Áudio</p>
+        <h2>Headset sem fio PULSE Elite (PS5)</h2>
+        <p class="item-txt">Headset sem fio da própria Sony, feito para o PS5, para quem joga online e precisa ouvir bem o jogo e falar com o time sem fios no caminho. O ponto forte é a integração com o console e o conforto em sessões longas. Dica: headsets entram em promoção o ano todo; acompanhe o preço antes de comprar.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0DSWL1FH8?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_headset_gamer" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/gta-vi.jpg" alt="Grand Theft Auto VI (PS5)" width="480" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Jogo</p>
+        <h2>Grand Theft Auto VI (PS5)</h2>
+        <p class="item-txt">Para quem quer um dos grandes lançamentos do PS5, em mundo aberto e com muito conteúdo para horas de jogo. Prefira a mídia física se pretende revender depois. Dica: jogos costumam ter quedas de preço meses após o lançamento; um alerta de preço-alvo evita pagar o valor cheio.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0H6KT2RWH?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_jogo_ps5" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-media"><img src="assets/achados/zelda-ocarina.jpg" alt="The Legend of Zelda: Ocarina of Time (Nintendo Switch 2)" width="370" height="600" loading="lazy" decoding="async"></div>
+      <div class="item-body">
+        <p class="item-cat">Jogo</p>
+        <h2>The Legend of Zelda: Ocarina of Time (Nintendo Switch 2)</h2>
+        <p class="item-txt">Para quem quer jogar um clássico da franquia Zelda no Switch 2, ótimo tanto para quem nunca jogou quanto para matar a saudade. Atenção: esta é a edição para Switch 2. Dica: jogos da Nintendo mantêm o valor, então a queda de preço é rara; monitore e aja quando ela vier.</p>
+        <div class="item-actions">
+          <a class="btn btn-amazon" href="https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=producttra043-20" target="_blank" rel="sponsored noopener">Ver na Amazon</a>
+          <a class="btn btn-ghost" href="https://t.me/MyProductTrackerBot?start=achados_jogo_switch" target="_blank" rel="noopener">Monitorar preço no bot</a>
+        </div>
+      </div>
+    </article>
+    </div>
+    <p class="updated">Última atualização: <time datetime="2026-12-05">5 de dezembro de 2026</time></p>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Quer vigiar o preço do seu produto?</h2>
+    <p>Envie o link para o Product Tracker Bot no Telegram e receba o alerta na queda, ou no seu preço-alvo. É grátis.</p>
+    <a href="https://t.me/MyProductTrackerBot?start=achados" class="btn btn-lg btn-light" target="_blank" rel="noopener">Usar no Telegram</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p style="margin-top:0">Product Tracker Bot · <a href="https://t.me/MyProductTrackerBot?start=achados" target="_blank" rel="noopener">@MyProductTrackerBot</a></p>
+  <nav class="footer-guides" aria-label="Navegação do site">
+    <span class="footer-guides-label">Navegue</span>
+    <a href="index.html">Home</a>
+    <a href="como-usar.html">Como usar</a>
+    <a href="blog/index.html">Artigos</a>
+    <a href="achados-eletronicos.html">Achados em eletrônicos</a>
+  </nav>
+  <p style="margin-top:0.3rem;font-size:0.75rem;">Como Associado da Amazon, recebo por compras qualificadas.</p>
+  <p style="margin-top:0.3rem;font-size:0.75rem;">Amazon, PlayStation, Nintendo e Switch são marcas registradas de seus respectivos proprietários.</p>
+</footer>
+
+<script src="assets/menu.js" defer></script>
+</body>
+</html>

@@ -19,8 +19,8 @@
 })();
 </script>
 <meta name="google-site-verification" content="Y5pyh0xqzwga-Jsi1Jik0nTd_6xmw3yqABaqvuwSf7w" />
-<title>Product Tracker Bot — Monitore preços em 13 lojas pelo Telegram</title>
-<meta name="description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung e LG pelo Telegram e receba alertas quando o preço cair. Economize nas suas compras!">
+<title>Product Tracker Bot — Monitore preços em 16 lojas pelo Telegram</title>
+<meta name="description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung, LG, MadeiraMadeira, Tok&Stok e Mobly pelo Telegram e receba alertas quando o preço cair. Economize nas suas compras!">
 <link rel="canonical" href="https://myproducttracker.com/">
 
 <!-- Favicon -->
@@ -32,8 +32,8 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Product Tracker Bot">
 <meta property="og:url" content="https://myproducttracker.com/">
-<meta property="og:title" content="Product Tracker Bot — Monitore preços em 13 lojas pelo Telegram">
-<meta property="og:description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung e LG pelo Telegram. Receba alertas automáticos quando o preço cair.">
+<meta property="og:title" content="Product Tracker Bot — Monitore preços em 16 lojas pelo Telegram">
+<meta property="og:description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung, LG, MadeiraMadeira, Tok&Stok e Mobly pelo Telegram. Receba alertas automáticos quando o preço cair.">
 <meta property="og:image" content="https://myproducttracker.com/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,8 +42,8 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://myproducttracker.com/">
-<meta name="twitter:title" content="Product Tracker Bot — Monitore preços em 13 lojas pelo Telegram">
-<meta name="twitter:description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung e LG pelo Telegram. Receba alertas automáticos quando o preço cair.">
+<meta name="twitter:title" content="Product Tracker Bot — Monitore preços em 16 lojas pelo Telegram">
+<meta name="twitter:description" content="Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung, LG, MadeiraMadeira, Tok&Stok e Mobly pelo Telegram. Receba alertas automáticos quando o preço cair.">
 <meta name="twitter:image" content="https://myproducttracker.com/assets/og-card.jpg">
 
 <!-- Schema.org -->
@@ -59,7 +59,7 @@
     "price": "0",
     "priceCurrency": "BRL"
   },
-  "description": "Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung e LG pelo Telegram."
+  "description": "Monitore preços no Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung, LG, MadeiraMadeira, Tok&Stok e Mobly pelo Telegram."
 }
 </script>
 <script type="application/ld+json">
@@ -96,7 +96,7 @@
       "name": "Quais lojas são suportadas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O bot suporta 13 lojas, em dois grupos. Marketplaces: Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu. Lojas Oficiais: Electrolux, Brastemp, Consul, Samsung e LG. Basta colar o link do produto de qualquer uma delas."
+        "text": "O bot suporta 16 lojas, em três grupos. Marketplaces: Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu. Lojas Oficiais: Electrolux, Brastemp, Consul, Samsung e LG. Móveis: MadeiraMadeira, Tok&Stok e Mobly. Basta colar o link do produto de qualquer uma delas."
       }
     },
     {
@@ -372,6 +372,9 @@ section { padding: 5rem 1.5rem; }
 .chip-cs i { background: #E87722; }
 .chip-sm i { background: #1428A0; }
 .chip-lg i { background: #A50034; }
+.chip-mm i { background: #8B5A2B; }
+.chip-ts i { background: #7C3AED; }
+.chip-mb i { background: #0B7A55; }
 .chip-eh i, .chip-sm i, .chip-lg i { box-shadow: 0 0 0 1px rgba(255,255,255,0.45); }
 
 /* ── Steps (Como funciona / Por que usar) ───────────────── */
@@ -710,6 +713,12 @@ html.showcase-off [data-showcase-only] { display: none !important; }
       <span class="chip chip-lg"><i></i>LG</span>
       <span class="chip chip-sm"><i></i>Samsung</span>
     </div>
+    <p class="chips-label" id="lbl-mov">Móveis</p>
+    <div class="store-chips" role="group" aria-labelledby="lbl-mov">
+      <span class="chip chip-mm"><i></i>MadeiraMadeira</span>
+      <span class="chip chip-mb"><i></i>Mobly</span>
+      <span class="chip chip-ts"><i></i>Tok&Stok</span>
+    </div>
     <a href="https://telegram.me/MyProductTrackerBot?start=landing" class="btn btn-lg" target="_blank" rel="noopener">Usar no Telegram</a>
   </div>
 </section>
@@ -781,7 +790,7 @@ html.showcase-off [data-showcase-only] { display: none !important; }
       <div class="feature-card">
         <span class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
         <h4>Múltiplas Lojas</h4>
-        <p>Suporta os maiores marketplaces do Brasil (Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu) e as lojas oficiais Electrolux, Brastemp, Consul, Samsung e LG.</p>
+        <p>Suporta os maiores marketplaces do Brasil (Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu), as lojas oficiais Electrolux, Brastemp, Consul, Samsung e LG e as lojas de móveis MadeiraMadeira, Tok&Stok e Mobly.</p>
       </div>
       <div class="feature-card">
         <span class="feature-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/><polyline points="17 18 23 18 23 12"/></svg></span>
@@ -912,7 +921,7 @@ html.showcase-off [data-showcase-only] { display: none !important; }
       </div>
       <div class="faq-card">
         <h4>Quais lojas são suportadas?</h4>
-        <p>O bot suporta 13 lojas, em dois grupos. <b>Marketplaces:</b> Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu. <b>Lojas Oficiais:</b> Electrolux, Brastemp, Consul, Samsung e LG. Basta colar o link do produto de qualquer uma delas.</p>
+        <p>O bot suporta 16 lojas, em três grupos. <b>Marketplaces:</b> Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte e Magalu. <b>Lojas Oficiais:</b> Electrolux, Brastemp, Consul, Samsung e LG. <b>Móveis:</b> MadeiraMadeira, Tok&Stok e Mobly. Basta colar o link do produto de qualquer uma delas.</p>
       </div>
       <div class="faq-card">
         <h4>O que são as Lojas Oficiais?</h4>
@@ -955,7 +964,7 @@ html.showcase-off [data-showcase-only] { display: none !important; }
     <a href="blog/index.html">Artigos</a>
     <a href="achados-eletronicos.html">Achados em eletrônicos</a>
   </nav>
-  <p style="margin-top:0.3rem;font-size:0.75rem;">Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung e LG são marcas registradas de seus respectivos proprietários.</p>
+  <p style="margin-top:0.3rem;font-size:0.75rem;">Mercado Livre, Amazon, Shopee, AliExpress, KaBuM!, Pichau, Terabyte, Magalu, Electrolux, Brastemp, Consul, Samsung, LG, MadeiraMadeira, Tok&Stok e Mobly são marcas registradas de seus respectivos proprietários.</p>
 </footer>
 
 <script src="assets/menu.js" defer></script>

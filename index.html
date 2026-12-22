@@ -143,7 +143,6 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* ── Header ─────────────────────────────────────────────── */
 .site-header {
   position: sticky; top: 0; z-index: 60;
   background: rgba(15, 23, 41, 0.85);
@@ -180,7 +179,6 @@ a:hover { text-decoration: underline; }
 .nav-link:hover { color: var(--text); background: var(--accent-bg); text-decoration: none; }
 .nav-link.active { color: var(--accent); background: var(--accent-bg); }
 
-/* ── Mobile drawer menu ─────────────────────────────────── */
 .menu-toggle {
   display: none;
   align-items: center; justify-content: center;
@@ -248,7 +246,6 @@ body.menu-open .mobile-drawer { transform: translateX(0); }
 .drawer-cta { margin-top: auto; padding: 1.25rem; }
 .drawer-cta .btn { width: 100%; }
 
-/* ── Buttons / CTA ──────────────────────────────────────── */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   background: var(--accent); color: #fff;
@@ -270,7 +267,6 @@ body.menu-open .mobile-drawer { transform: translateX(0); }
 .btn-light { background: #fff; color: var(--accent); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25); }
 .btn-light:hover { background: #f1f5f9; color: #2563eb; }
 
-/* ── Sections ───────────────────────────────────────────── */
 section { padding: 5rem 1.5rem; }
 .alt { background: var(--bg-alt); }
 .container { max-width: var(--max-width); margin: 0 auto; }
@@ -285,7 +281,6 @@ section { padding: 5rem 1.5rem; }
   max-width: 640px; margin: 0 auto 3rem; font-size: 1.05rem;
 }
 
-/* ── Hero ───────────────────────────────────────────────── */
 .hero {
   position: relative;
   min-height: 52vh;
@@ -369,7 +364,6 @@ section { padding: 5rem 1.5rem; }
 .chip-mb i { background: #0B7A55; }
 .chip-eh i, .chip-sm i, .chip-lg i { box-shadow: 0 0 0 1px rgba(255,255,255,0.45); }
 
-/* ── Steps (Como funciona / Por que usar) ───────────────── */
 .steps {
   display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;
 }
@@ -396,7 +390,6 @@ section { padding: 5rem 1.5rem; }
 .step h3 { font-size: 1.05rem; margin-bottom: 0.5rem; letter-spacing: -0.01em; }
 .step p { font-size: 0.92rem; color: var(--muted); }
 
-/* ── Features ───────────────────────────────────────────── */
 .features-grid {
   display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;
 }
@@ -425,7 +418,6 @@ section { padding: 5rem 1.5rem; }
   color: var(--accent); font-family: inherit;
 }
 
-/* ── Mockup Telegram (dark) ─────────────────────────────── */
 .mockup-phone {
   max-width: 400px; margin: 2rem auto 0;
   background: #0a0f1e; border: 1px solid var(--border);
@@ -491,7 +483,6 @@ section { padding: 5rem 1.5rem; }
 .msg-time { font-size: 0.65rem; color: var(--muted); margin-top: 2px; text-align: right; }
 .msg.user .msg-time { color: rgba(255, 255, 255, 0.75); }
 
-/* Typing indicator */
 .typing {
   display: inline-flex; gap: 4px; align-items: center;
   background: var(--card); border: 1px solid var(--border);
@@ -509,7 +500,6 @@ section { padding: 5rem 1.5rem; }
   40% { opacity: 1; transform: translateY(-3px); }
 }
 
-/* ── FAQ ────────────────────────────────────────────────── */
 .faq-list {
   max-width: 800px; margin: 0 auto;
   display: flex; flex-direction: column; gap: 0.75rem;
@@ -524,7 +514,6 @@ section { padding: 5rem 1.5rem; }
 .faq-card p { font-size: 0.92rem; color: var(--muted); }
 .faq-card b { color: var(--text); font-weight: 600; }
 
-/* ── CTA final ──────────────────────────────────────────── */
 .cta-section {
   position: relative; text-align: center;
   padding: 5rem 1.5rem; overflow: hidden;
@@ -547,7 +536,6 @@ section { padding: 5rem 1.5rem; }
 }
 .cta-section .btn { position: relative; }
 
-/* ── Footer ─────────────────────────────────────────────── */
 footer {
   text-align: center; padding: 2rem 1.5rem;
   font-size: 0.85rem; color: var(--muted);
@@ -557,7 +545,6 @@ footer {
 footer a { color: var(--muted); text-decoration: underline; }
 footer a:hover { color: var(--accent); }
 
-/* ── Footer guides ──────────────────────────────────────── */
 .footer-guides {
   display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem;
   justify-content: center; align-items: center;
@@ -569,7 +556,6 @@ footer a:hover { color: var(--accent); }
   font-size: 0.68rem; font-weight: 700; color: var(--muted);
 }
 
-/* ── Produtos Monitorados (teaser) ──────────────────────── */
 .dq-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -599,14 +585,9 @@ footer a:hover { color: var(--accent); }
 .dq-price b { color: var(--text); font-weight: 700; }
 .dq-more { text-align: center; margin-top: 2rem; }
 
-/* ── Vitrine pausada (flag em assets/showcase-flag.js) ──── */
-/* "showcase-off" é aplicado no <head>, antes do body renderizar: a seção e os
- * links somem já no primeiro paint (sem flash) e o layout não guarda espaços
- * órfãos (o <li> inteiro é escondido, não só o <a>). Reativar = flag true. */
 html.showcase-off #destaques,
 html.showcase-off [data-showcase-only] { display: none !important; }
 
-/* ── Responsive ─────────────────────────────────────────── */
 @media (max-width: 640px) {
   .dq-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; }
   .hero { min-height: auto; padding: 3.5rem 1rem; }
@@ -944,20 +925,14 @@ html.showcase-off [data-showcase-only] { display: none !important; }
 
 <script src="assets/menu.js" defer></script>
 <script>
-/* Teaser "Produtos Monitorados": lê o mesmo snapshot da vitrine (showcase/index.json)
- * e mostra alguns cards de família. Falha silenciosa: se não houver dados, a seção
- * permanece oculta (hidden). */
 (function () {
   "use strict";
-  // Vitrine pausada (assets/showcase-flag.js): não busca o snapshot, não monta
-  // cards e não exibe a seção. Reativar = flag true, sem mexer neste bloco.
   if (window.PT_SHOWCASE_ENABLED === false) return;
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
-  // Só http(s)/relativo em src — bloqueia javascript:/data: vindos do snapshot.
   function safeUrl(u) {
     var s = String(u == null ? "" : u).trim();
     if (!s) return "";
@@ -994,7 +969,7 @@ html.showcase-off [data-showcase-only] { display: none !important; }
       grid.innerHTML = fams.map(card).join("");
       sec.hidden = false;
     })
-    .catch(function () { /* mantém a seção oculta */ });
+    .catch(function () {});
 })();
 </script>
 </body>
